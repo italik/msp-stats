@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T13:35:59.558Z",
+  "generatedAt": "2027-01-02T12:09:11.784Z",
   "overall": {
-    "lastUpdated": "2027-01-01T13:35:59.558Z"
+    "lastUpdated": "2027-01-02T12:09:11.784Z"
   },
   "summary": {
     "title": "Trust, measured daily",
@@ -15,19 +15,19 @@
       {
         "id": "ticket-volume",
         "label": "Tickets opened",
-        "value": "40",
+        "value": "31",
         "context": "Yesterday"
       },
       {
         "id": "resolved-tickets",
         "label": "Tickets resolved",
-        "value": "29",
+        "value": "23",
         "context": "Yesterday"
       },
       {
         "id": "sla-attainment",
         "label": "SLA attainment",
-        "value": "98.2%",
+        "value": "98.6%",
         "context": "Rolling 30 days"
       },
       {
@@ -49,17 +49,17 @@
     "current": {
       "slaAttainment": {
         "label": "SLA attainment",
-        "value": "98.2%",
+        "value": "98.6%",
         "context": "Rolling 30 days"
       },
       "resolvedTickets": {
         "label": "Tickets resolved",
-        "value": "29",
+        "value": "23",
         "context": "Yesterday"
       },
       "ticketVolume": {
         "label": "Tickets opened",
-        "value": "40",
+        "value": "31",
         "context": "Yesterday"
       }
     },
@@ -67,34 +67,30 @@
       {
         "id": "ticket-volume",
         "label": "Tickets opened",
-        "value": "40",
+        "value": "31",
         "context": "Yesterday"
       },
       {
         "id": "resolved-tickets",
         "label": "Tickets resolved",
-        "value": "29",
+        "value": "23",
         "context": "Yesterday"
       },
       {
         "id": "first-response-median",
-        "label": "Average first response",
-        "value": "76m",
+        "label": "Median first response",
+        "value": "78m",
         "context": "Rolling 30 days"
       },
       {
         "id": "resolution-median",
-        "label": "Average time to resolution",
-        "value": "0.67h",
+        "label": "Median time to resolution",
+        "value": "5.2h",
         "context": "Rolling 30 days"
       }
     ],
     "trends": {
       "slaAttainment": [
-        {
-          "date": "2026-12-01",
-          "value": 98.5
-        },
         {
           "date": "2026-12-03",
           "value": 98.4
@@ -210,13 +206,13 @@
         {
           "date": "2027-01-01",
           "value": 98.2
+        },
+        {
+          "date": "2027-01-02",
+          "value": 98.6
         }
       ],
       "ticketsOpened": [
-        {
-          "date": "2026-11-30",
-          "value": 198
-        },
         {
           "date": "2026-12-02",
           "value": 38
@@ -332,13 +328,13 @@
         {
           "date": "2026-12-31",
           "value": 40
+        },
+        {
+          "date": "2027-01-01",
+          "value": 31
         }
       ],
       "ticketsResolved": [
-        {
-          "date": "2026-11-30",
-          "value": 160
-        },
         {
           "date": "2026-12-02",
           "value": 19
@@ -454,6 +450,10 @@
         {
           "date": "2026-12-31",
           "value": 29
+        },
+        {
+          "date": "2027-01-01",
+          "value": 23
         }
       ]
     }
@@ -527,10 +527,6 @@
     "trends": {
       "openCriticalVulnerabilities": [
         {
-          "date": "2026-12-01",
-          "value": 12
-        },
-        {
           "date": "2026-12-03",
           "value": 12
         },
@@ -644,15 +640,15 @@
         },
         {
           "date": "2027-01-01",
+          "value": 12
+        },
+        {
+          "date": "2027-01-02",
           "value": 12
         }
       ],
       "openHighVulnerabilities": [
         {
-          "date": "2026-12-01",
-          "value": 21
-        },
-        {
           "date": "2026-12-03",
           "value": 21
         },
@@ -766,6 +762,10 @@
         },
         {
           "date": "2027-01-01",
+          "value": 21
+        },
+        {
+          "date": "2027-01-02",
           "value": 21
         }
       ]
@@ -775,19 +775,19 @@
     {
       "name": "HaloPSA",
       "status": "current",
-      "lastSuccessfulRefresh": "2027-01-01T13:35:56.026Z",
-      "note": "HaloPSA reports 304, 352, 353, 349, and 350 live"
+      "lastSuccessfulRefresh": "2027-01-02T12:09:06.962Z",
+      "note": "Using HaloPSA fixture payload; live report fetch failed: HaloPSA report payload did not include loaded report rows"
     },
     {
       "name": "Qualys",
       "status": "current",
-      "lastSuccessfulRefresh": "2027-01-01T13:35:59.557Z",
+      "lastSuccessfulRefresh": "2027-01-02T12:09:11.783Z",
       "note": "Using Qualys fixture payload"
     },
     {
       "name": "Datto RMM",
       "status": "current",
-      "lastSuccessfulRefresh": "2027-01-01T13:35:59.558Z",
+      "lastSuccessfulRefresh": "2027-01-02T12:09:11.783Z",
       "note": "Using Datto RMM fixture payload"
     }
   ],
